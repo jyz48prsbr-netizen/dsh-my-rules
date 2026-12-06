@@ -23,7 +23,7 @@ import { parseRule, renderRule, resolveDir, slugify } from './rules-core.js'
 import { mountRulesApi } from './rules-api.js'
 
 /** Stable Cordis provider name. */
-export const name = 'dsh-my-rules'
+export const name = 'dsh-my-rules-plugin'
 
 /** Host services this plugin needs. */
 export const inject = ['systemPrompt', 'tools', 'commands', 'webServer']

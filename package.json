@@ -1,5 +1,5 @@
 {
-  "name": "dsh-my-rules",
+  "name": "dsh-my-rules-plugin",
   "version": "1.0.1",
   "type": "module",
   "description": "个人规则文件插件：一条规则一个 Markdown 文件，随时自由编辑、增删、停用；生效中的规则会注入到每个会话的系统提示词里。",

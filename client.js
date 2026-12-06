@@ -10,7 +10,7 @@
  * tool and this page therefore always agree about what is on disk.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-my-rules',
+  id: 'dsh-my-rules-plugin',
   factory(require) {
     const react = require('react')
     const { useState, useEffect, useCallback, useMemo } = react
@@ -329,7 +329,7 @@ window.__ModuleLoader__.load({
       }, ({ subject }) => {
         const pkg = subject?.pkg
         if (subject?.kind !== 'bundle' && subject?.kind !== 'row') return null
-        if (pkg !== undefined && pkg !== null && typeof pkg.name === 'string' && pkg.name !== 'dsh-my-rules') return null
+        if (pkg !== undefined && pkg !== null && typeof pkg.name === 'string' && pkg.name !== 'dsh-my-rules-plugin') return null
         return react.createElement(RulesPanel)
       }))
     }
